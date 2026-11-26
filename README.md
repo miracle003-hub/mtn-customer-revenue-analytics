@@ -3,7 +3,7 @@
 **SQL Server | Python | Power BI**
 Portfolio project by **Meera** ([Data with Meera](https://github.com/))
 
-![MTN dashboard](dashboard.png)
+![MTN dashboard](mtn data5.png)
 
 > **Note:** all data in this project is **simulated**. It was generated with Python for practice and is not real MTN data.
 
